@@ -1,12 +1,12 @@
 # Awesome Marketing Agents
 
-A small, hand-checked list of AI agents for B2B marketing and sales.
+A small list of AI agents for B2B marketing and sales, with prices checked against each vendor's own page.
 
-**Every price below was read on the vendor's own pricing page, and each row says on which day.** Nothing is copied from other directories, and nothing is listed for payment. If a vendor page changes, the row changes or goes.
+**Every price below was read on the vendor's own pricing page, and each row says on which day.** The reading is done by an AI assistant (Claude); a person has not re-read every row, so check the linked page before you buy. Nothing is copied from other directories, and nothing is listed for payment. If a vendor page changes, the row changes or goes.
 
 - Machine-readable data: [`data/prices.csv`](data/prices.csv) and [`data/price_changes.csv`](data/price_changes.csv)
 - How rows are checked: [`METHODOLOGY.md`](METHODOLOGY.md)
-- Spotted a wrong price? Open an issue with the vendor link. We re-check within 7 days.
+- Spotted a wrong price? Open an issue with the vendor link. We will re-check it against the vendor's page.
 
 Last full check: 2026-12-22 · 11 tools · 4 confirmed price changes
 
