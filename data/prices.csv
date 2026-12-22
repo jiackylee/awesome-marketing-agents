@@ -1,0 +1,19 @@
+tool,category,plan,price_usd,unit,billing,includes,source_url,checked_on,checks
+11x,ai_sdr,Growth,36000,year,annual,"2,000 new prospects/month",https://11x.ai,2026-12-22,1
+Artisan,ai_sdr,Free,0,month,,300 credits/month,https://www.artisan.co/self-serve,2026-12-22,2
+Artisan,ai_sdr,Intern,250,month,annual,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
+Artisan,ai_sdr,Employee,600,month,annual,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
+AiSDR,ai_sdr,Pay as you go,1.50,person prospected,,team plans by quote,https://aisdr.com/pricing,2026-12-22,2
+UserGems,buyer_signals,Core,40000,year,annual,$3k implementation,https://www.usergems.com/pricing,2026-12-22,2
+UserGems,buyer_signals,Advanced,75000,year,annual,$5k implementation,https://www.usergems.com/pricing,2026-12-22,2
+UserGems,buyer_signals,Elite,150000,year,annual,$10k implementation,https://www.usergems.com/pricing,2026-12-22,2
+Common Room,buyer_signals,Essential,2500,month,annual,"5 seats, up to 100k contacts",https://www.commonroom.io/pricing,2026-12-22,2
+Crustdata,data_for_agents,Enterprise,,,,contact sales only,https://crustdata.com/pricing,2026-12-22,2
+Clay,data_for_agents,Flex,50,month,monthly,"500 data credits/month, 3K actions/month",https://www.clay.com/pricing,2026-12-22,2
+Boomerang,warm_intros,Starter,250,month,monthly or annual,,https://getboomerang.ai/pricing,2026-12-22,2
+Boomerang,warm_intros,Company,30000,year,annual,,https://getboomerang.ai/pricing,2026-12-22,2
+Nayak,call_guidance,Hourly,39,hour,monthly or annual,20/40/60 hours = $780/$1560/$2340 per month,https://www.nayak.ai/pricing,2026-12-22,2
+Peec AI,ai_search_visibility,Starter,95,month,monthly,50 prompts (15% off annual),https://www.peec.ai/pricing,2026-12-22,2
+Peec AI,ai_search_visibility,Pro,245,month,monthly,150 prompts,https://www.peec.ai/pricing,2026-12-22,2
+Peec AI,ai_search_visibility,Advanced,495,month,monthly,350 prompts,https://www.peec.ai/pricing,2026-12-22,2
+Profound,ai_search_visibility,Enterprise,,,annual,custom,https://www.tryprofound.com/pricing,2026-12-22,2
