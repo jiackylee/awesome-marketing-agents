@@ -1,9 +1,20 @@
 tool,category,plan,price_usd,unit,billing,includes,source_url,checked_on,checks
-11x,ai_sdr,Growth,36000,year,annual,"2,000 new prospects/month",https://11x.ai,2026-12-22,1
-Artisan,ai_sdr,Free,0,month,,300 credits/month,https://www.artisan.co/self-serve,2026-12-22,2
-Artisan,ai_sdr,Intern,250,month,annual,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
-Artisan,ai_sdr,Employee,600,month,annual,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
-AiSDR,ai_sdr,Pay as you go,1.50,person prospected,,team plans by quote,https://aisdr.com/pricing,2026-12-22,2
+11x,ai_sdr,Growth,36000,year,annual,"up to 5 users, 2,000 new prospects/month, managed mailboxes; the 11x help center shows $3,750/month billed annually for the same plan, so confirm with sales",https://www.11x.ai/products/alice/pricing,2026-12-23,2
+Artisan,ai_sdr,Free,0,month,,300 credits/month,https://www.artisan.co/self-serve,2026-12-23,3
+Artisan,ai_sdr,Intern,250,month,annual,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,3
+Artisan,ai_sdr,Intern,280,month,monthly,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,300,month,annual,"12K credits/month, ~600 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,330,month,monthly,"12K credits/month, ~600 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,400,month,annual,"16K credits/month, ~800 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,440,month,monthly,"16K credits/month, ~800 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,600,month,annual,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,3
+Artisan,ai_sdr,Employee,660,month,monthly,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,800,month,annual,"34K credits/month, ~1,700 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,880,month,monthly,"34K credits/month, ~1,700 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,1000,month,annual,"42K credits/month, ~2,100 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,1110,month,monthly,"42K credits/month, ~2,100 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+AiSDR,ai_sdr,Pay as you go,1.50,person prospected,,"team plans for 1,000+ people/month by quote, up to 40% lower per contact",https://aisdr.com/pricing,2026-12-23,3
+AiSDR,ai_sdr,Warmed-up mailbox,33,mailbox,,optional add-on; the page does not say how often it is charged,https://aisdr.com/pricing,2026-12-23,1
 UserGems,buyer_signals,Core,40000,year,annual,$3k implementation,https://www.usergems.com/pricing,2026-12-22,2
 UserGems,buyer_signals,Advanced,75000,year,annual,$5k implementation,https://www.usergems.com/pricing,2026-12-22,2
 UserGems,buyer_signals,Elite,150000,year,annual,$10k implementation,https://www.usergems.com/pricing,2026-12-22,2
