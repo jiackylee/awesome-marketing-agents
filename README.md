@@ -23,9 +23,9 @@ Last full check: 2026-12-22 · 11 tools · 4 confirmed price changes
 
 | Tool | What it does (vendor's words, shortened) | Entry price | Checked |
 |---|---|---|---|
-| [11x](https://11x.ai) | AI voice and sales agents for inbound, outbound and expansion | Growth from $36,000/yr, annual, 2,000 new prospects/month | 2026-12-22 |
-| [Artisan](https://www.artisan.co/self-serve) | "AI employees" for outbound (Ava), inbound (Aaron) and demos (Aria) | Free $0 (300 credits/mo); Intern $250/mo billed annually, ~500 leads/mo | 2026-12-22 |
-| [AiSDR](https://aisdr.com/pricing) | Finds in-market prospects, researches them, sends personalised outreach | $1.50 per person prospected; team plans by quote | 2026-12-22 |
+| [11x](https://www.11x.ai/products/alice/pricing) | AI voice and sales agents for inbound, outbound and expansion | Growth from $36,000/yr, billed annually, 2,000 new prospects/month. The [11x help center](https://docs.11x.ai/help-center/overview/11x-pricing-overview) shows $3,750/mo billed annually for the same plan, so confirm with sales | 2026-12-23 |
+| [Artisan](https://www.artisan.co/self-serve) | "AI employees" for outbound (Ava), inbound (Aaron) and demos (Aria) | Free $0 (300 credits/mo); Intern from $250/mo billed annually or $280 monthly, ~500 leads/mo; Employee from $600 or $660, ~1,250 leads/mo | 2026-12-23 |
+| [AiSDR](https://aisdr.com/pricing) | Finds in-market prospects, researches them, sends personalised outreach | $1.50 per person prospected; team plans by quote | 2026-12-23 |
 
 ## Buyer signals and data for agents
 
