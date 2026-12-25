@@ -8,7 +8,7 @@ A small list of AI agents for B2B marketing and sales, with prices checked again
 - How rows are checked: [`METHODOLOGY.md`](METHODOLOGY.md)
 - Spotted a wrong price? Open an issue with the vendor link. We will re-check it against the vendor's page.
 
-Last full check: 2026-12-22 · 11 tools · 4 confirmed price changes
+Last full check: 2026-12-22 · 12 tools · 4 confirmed price changes
 
 ## Contents
 
@@ -35,6 +35,7 @@ Last full check: 2026-12-22 · 11 tools · 4 confirmed price changes
 | [Common Room](https://www.commonroom.io/pricing) | Buyer intelligence that ties intent signals to the people behind them | Essential $2,500/mo, billed annually, 5 seats, up to 100k contacts | 2026-12-22 |
 | [Crustdata](https://crustdata.com/pricing) | Live people and company data for AI agents | Contact sales only | 2026-12-22 |
 | [Clay](https://www.clay.com/pricing) | Data sourcing, enrichment and AI agent workflows for GTM | Flex $50/mo, monthly only, 500 data credits | 2026-12-22 |
+| [Leadsets](https://www.leadsets.ai/pricing) | B2B contact data API and remote MCP server for AI agents | Free plan, then Solo $29/mo, flat monthly, no credits | 2026-12-25 |
 
 ## Warm introductions
 
