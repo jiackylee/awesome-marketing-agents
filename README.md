@@ -9,7 +9,7 @@ A small list of AI agents for B2B marketing and sales, with prices checked again
 - Spotted a wrong price? Open an issue with the vendor link. We will re-check it against the vendor's page.
 - Work on one of these tools? You can suggest your own with a pull request. It gets the same check as every other row, and the row says who suggested it.
 
-Last full check: 2026-12-27 and 28 · 42 tools · 14 confirmed price or plan changes
+Last full check: 2026-12-27 and 28 · 43 tools · 14 confirmed price or plan changes
 
 ## Contents
 
@@ -56,6 +56,7 @@ Last full check: 2026-12-27 and 28 · 42 tools · 14 confirmed price or plan cha
 | [Crustdata](https://crustdata.com/pricing) | Live people and company data for AI agents | No price on the page; the API is credit-based, by quote | 2026-12-27 |
 | [Clay](https://www.clay.com/pricing) | Data sourcing, enrichment and AI agent workflows for GTM | Flex $50/mo, monthly only, 500 data credits; Launch $185/mo, or $167 billed annually | 2026-12-28 |
 | [Leadsets](https://www.leadsets.ai/pricing) | B2B contact data API and remote MCP server for AI agents | Free: 1,000 enrichments and 100 searches, one time; Solo $29/mo with limits per rolling 8 hours. Suggested by its founder ([#2](https://github.com/jiackylee/awesome-marketing-agents/pull/2)) | 2026-12-28 |
+| [Airscale](https://airscale.io/pricing) | Waterfall enrichment and AI research for B2B prospecting, with a remote MCP server | Starter $49/mo, 4,000 credits/month; 14-day free trial. Suggested by the Airscale team | 2026-12-28 |
 | [Abmatic AI](https://abmatic.ai/pricing) | AI-native platform for B2B marketing teams: ads, outbound, website chat | Freemium $0; Advanced $3,000/mo billed annually | 2026-12-28 |
 | [Alphie](https://meetalphie.com/pricing) | Identifies companies on your site and converts them by chat and email | Seed $249/mo, or $209/mo billed yearly, up to 250 identified companies/month | 2026-12-27 |
 | [Octolens](https://octolens.com/pricing) | Tracks mentions of your brand and competitors across socials, communities and media | Pro $159/mo billed annually, 15,000 mentions, 10 keywords | 2026-12-28 |

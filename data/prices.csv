@@ -68,6 +68,10 @@ Leadsets,data_for_agents,Solo,29,month,monthly,"1,000 enrichments and 500 search
 Leadsets,data_for_agents,Pro,99,month,monthly,"15,000 enrichments and 7,500 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
 Leadsets,data_for_agents,Team,399,month,monthly,"150,000 enrichments and 75,000 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
 Leadsets,data_for_agents,Max,999,month,monthly,"225,000 enrichments and 112,500 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
+Airscale,data_for_agents,Starter,49,month,monthly,"4,000 credits/month; credits roll over and never expire; unlimited users; 14-day free trial",https://airscale.io/pricing,2026-12-28,1
+Airscale,data_for_agents,Pro,99,month,monthly,"12,000 credits/month",https://airscale.io/pricing,2026-12-28,1
+Airscale,data_for_agents,Growth,189,month,monthly,"from 25,000 credits/month (5 credit volumes to pick from)",https://airscale.io/pricing,2026-12-28,1
+Airscale,data_for_agents,Scale,,,custom,"custom credit balance, by quote",https://airscale.io/pricing,2026-12-28,1
 Orange Slice,data_for_agents,Pay as you go,0,month,usage,vendor cost plus 25%,https://www.orangeslice.ai/pricing,2026-12-28,1
 Orange Slice,data_for_agents,Pro,99,month,monthly,$50 of usage at vendor cost,https://www.orangeslice.ai/pricing,2026-12-28,1
 Orange Slice,data_for_agents,Agency,499,month,monthly,$250 of usage at vendor cost,https://www.orangeslice.ai/pricing,2026-12-28,1
