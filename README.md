@@ -9,7 +9,7 @@ A small list of AI agents for B2B marketing and sales, with prices checked again
 - Spotted a wrong price? Open an issue with the vendor link. We will re-check it against the vendor's page.
 - Work on one of these tools? You can suggest your own with a pull request. It gets the same check as every other row, and the row says who suggested it.
 
-Last full check: 2026-12-27 and 28 · 42 tools · 14 confirmed price or plan changes
+Last full check: 2026-12-27 and 28 · 43 tools · 14 confirmed price or plan changes
 
 ## Contents
 
@@ -99,6 +99,7 @@ Last full check: 2026-12-27 and 28 · 42 tools · 14 confirmed price or plan cha
 
 | Tool | What it does (vendor's words, shortened) | Entry price | Checked |
 |---|---|---|---|
+| [Improvado AI Agent](https://improvado.io/products/ai-agent) | Compares campaign spend and results across connected ad channels and creates charts and reports. Suggested by the Improvado team. | [Starter from $20,000/year](https://improvado.io/pricing), 20 AI Agent actions/day | 2026-12-29 |
 | [Mavek](https://mavek.ai/pricing/) | Organic growth agent for Google and AI search | Starter $18/mo, 50 tracked keywords | 2026-12-28 |
 | [Playad](https://playad.ai/pricing) | "AI marketing team" for Meta, Google, TikTok, Amazon and LinkedIn ads | Intern $39/mo, 330 credits | 2026-12-28 |
 | [Ryze AI](https://www.get-ryze.ai/pricing) | "AI autopilot for paid ads & SEO" | Paid Ads $89/mo, billed monthly | 2026-12-27 |
