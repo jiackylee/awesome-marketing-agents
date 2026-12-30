@@ -94,6 +94,10 @@ Clay,data_for_agents,Launch,167,month,annual,15K actions and 2.5K data credits/m
 Clay,data_for_agents,Launch,185,month,monthly,15K actions and 2.5K data credits/month (price from the page FAQ),https://www.clay.com/pricing,2026-12-28,2
 Clay,data_for_agents,Growth,446,month,annual,40K actions and 6K data credits/month,https://www.clay.com/pricing,2026-12-28,2
 Clay,data_for_agents,Growth,495,month,monthly,40K actions and 6K data credits/month (price from the page FAQ),https://www.clay.com/pricing,2026-12-28,2
+DafTipul B2B Website Contact & Tech Stack Enricher,data_for_agents,Pay as you go,0.004,enriched company domain,usage,"Public business contacts, email DNS records and website technologies per successfully enriched company domain; $4.00/1,000 on Apify Free; no start fee; $0 for dead, unreachable or empty sites",https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher,2026-12-30,1
+DafTipul B2B Website Contact & Tech Stack Enricher,data_for_agents,Pay as you go (Bronze),0.0036,enriched company domain,usage,"Same enrichment event, Bronze tier",https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher,2026-12-30,1
+DafTipul B2B Website Contact & Tech Stack Enricher,data_for_agents,Pay as you go (Silver),0.0034,enriched company domain,usage,"Same enrichment event, Silver tier",https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher,2026-12-30,1
+DafTipul B2B Website Contact & Tech Stack Enricher,data_for_agents,Pay as you go (Gold),0.0032,enriched company domain,usage,"Same enrichment event, Gold tier",https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher,2026-12-30,1
 Boomerang,warm_intros,Starter,250,month,monthly or annual,,https://getboomerang.ai/pricing,2026-12-28,3
 Boomerang,warm_intros,Company,30000,year,annual,,https://getboomerang.ai/pricing,2026-12-28,3
 Nayak,call_guidance,Hourly,39,hour,monthly or annual,20/40/60 hours = $780/$1560/$2340 per month,https://www.nayak.ai/pricing,2026-12-28,3
