@@ -65,6 +65,7 @@ Last full check: 2026-12-27 and 28 · 42 tools · 14 confirmed price or plan cha
 | [Bitscale](https://bitscale.ai/pricing) | CRM enrichment, data waterfalls and AI agents for outbound | Free $0 (200 credits); Growth $149/mo, 5,000 credits | 2026-12-28 |
 | [Persana AI](https://persana.ai/pricing) | 100+ data sources, web scraping and AI research for outreach | Free $0 (50 credits); Starter $68/mo billed annually, 24K credits/yr | 2026-12-28 |
 | [Autumn](https://www.autumn.ai/pricing) | People research index for agents | Hobby $20/mo, 2,000 credits | 2026-12-28 |
+| [DafTipul B2B Website Contact & Tech Stack Enricher](https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher) | Company domains turned into public business contacts, email DNS records and website technologies | Pay as you go $4.00/1,000 enriched company domains ($0.0036–$0.0032 per domain on paid Apify plans); no start fee. Suggested by its maintainer | 2026-12-30 |
 
 ## Warm introductions
 
